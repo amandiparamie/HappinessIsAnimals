@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Fish</title>
+	<script src="https://cdn.jsdelivr.net/npm/vue@2.6.14/dist/vue.js"></script>
+    <style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+body {
+	width: fit-content;
+	color: rgb(7, 6, 6);
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+}
+nav {
+	background-color: rgb(60, 151, 151);
+    display: flex;
+    flex-direction: row;
+	padding: 15px 25px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul {
+	display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 50px;
+    font-size: 18px;
+    color: aliceblue;
+}
+
+a {
+	text-decoration: none;
+}
+
+header {
+	background-color: rgba(0, 0, 0, 0.5);
+	padding: 20px;
+	text-align: center;
+}
+
+h1 {
+	margin: 0;
+	font-size: 48px;
+}
+
+main {
+	max-width:fit-content;
+	margin: 0 auto;
+	padding: 20px;
+}
+
+.sec1 {
+	max-width: fit-content;
+	margin: 40px;
+	background-image: url('https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Bg/Fish%20BG.jpg?raw=true');
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+	position: relative;
+	padding: 20px;
+	border-radius: 10px;
+}
+.sec1::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	backdrop-filter: blur(15%);
+	-webkit-backdrop-filter: blur(15%);
+	background-color: rgba(255, 255, 255, 0.7);
+	z-index: 1;
+	border-radius: 10px;
+}
+.sec1 > * {
+	position: relative;
+	z-index: 2;
+}
+.sec2 {
+	max-width: fit-content;
+	margin-bottom: 30px;
+}
+
+h2 {
+	font-size: 36px;
+	margin-top: 0;
+}
+
+p {
+	font-size: 18px;
+	line-height: 2.0;
+	margin: 0;
+}
+
+.fish-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 500px 500px;
+    justify-content: center;
+    gap: 45px;
+    margin: 15px;
+	padding: 15px 15px;
+}
+
+.fish-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* footer */
+.dfooter{
+	background-color: rgb(14, 78, 78);
+	box-shadow: 0 1px 1px 0 rgb(0, 0, 0);
+	box-sizing: border-box;
+	width: 100%;
+	height: 420px;
+	font: bold 13px sans-serif;
+	text-align: left;
+	padding: 50px 50px;
+	overflow: hidden;
+}
+
+/* Footer left */
+
+.dfooter .footer-left{
+	float: left;
+	margin-top: -15px;
+}
+
+/* Social Media */
+
+.dfooter .footer-icons{
+	display: flex;
+	justify-content: flex-start;
+	margin-top: 80px;
+}
+.dfooter .footer-icons a{
+	margin-right: 10px;
+}
+
+
+/* Footer Right */
+
+.dfooter .footer-right{
+	float: right;
+}
+
+.dfooter .footer-right p{
+	display: inline-block;
+	vertical-align: top;
+	margin: 15px 40px 0 0;
+	color: #ffffff;
+	font-size: 17px;
+}
+
+/* The commment form */
+
+.dfooter form{
+	display: inline-block;
+}
+
+.dfooter form input,
+.dfooter form textarea{
+	display: block;
+	border-radius: 6px;
+	box-sizing: border-box;
+	background-color: rgb(8, 43, 43);
+	box-shadow: 0 1px 0 0 rgba(19, 4, 4, 0.445);
+	border: none;
+	resize: none;
+	font: inherit;
+	font-size: 15px;
+	font-weight: normal;
+	color:  #ecf1f1;
+	width: 600px;
+	padding: 15px;
+}
+.dfooter form input{
+	height: 55px;
+	margin-bottom: 15px;
+}
+
+.dfooter form textarea{
+	height: 100px;
+	margin-bottom: 20px;
+}
+
+.dfooter form button{
+	border-radius: 3px;
+	background-color: rgb(31, 32, 32);
+	color: rgb(135, 155, 155);
+	box-shadow: 0 1px 0 0 rgba(19, 4, 4, 0.445);
+	padding: 15px 50px;
+	border-radius: 6px;
+	float: right;
+
+}
+
+    </style>
+</head>
+<body>
+    <nav> 
+        <img src ="https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Bg/my%20logo.png?raw=true" alt="logo" height="100" width="auto">
+        <ul>
+			<li><a href="Mini Project.html">Home</a></li>
+			<li><a href="About.html">About</a></li>
+			<li><a href="Mammals.html">Mammals</a></li>
+			<li><a href="Birds.html">Birds</a></li>
+			<li><a href="Reptiles.html">Reptiles</a></li>
+			<li><a href="Amphibians.html">Amphibians</a></li>
+			<li><a href="Fish.html">Fish</a></li>
+			<li><a href="Arthropods.html">Arthropods</a></li>
+        </ul>
+    </nav>
+	<header>
+		<h1>Fish</h1>
+	</header>
+	<main>
+		<section class="sec1">
+			<h2>Who are Fish?</h2>
+			<p>Fish are a diverse group of cold blooded aquatic animals that have a streamlined body shape with fins and scales covering their bodies. They obtain oxygen through gills, which extract dissolved oxygen from water, and most species lay eggs to reproduce. Fish are found in a wide range of aquatic environments, including freshwater, saltwater, and even brackish water.</p>
+            <p>Fish do have a highly developed sensory system that includes specialized organs for vision, hearing, taste, and smell. They also have a lateral line system, a series of sensory cells that run along the sides of their body and detect changes in water pressure and movement.</p>
+            <p>Fish play an important ecological role in maintaining the health and balance of aquatic ecosystems. They are a crucial source of food for both humans and other aquatic animals, and many species of fish have cultural and economic significance for communities around the world.</p>
+			<h2>Types of Fish</h2>
+			<p>Fish can be classified into several groups based on their physical characteristics, such as their body shape, size, and habitat. Some of the most common groups of fish include:</p>
+            <p>Cartilaginous Fish (Sharks, Rays, Skates), Bony Fish (Salmon, Trout, Tuna, Cod), Eels (Moray Eels, Conger Eels), Flatfish (Flounder, Sole, Halibut), Lampreys (Sea Lampreys)</p>
+		</section>
+		<section class="sec2">
+			<p>Here are some pictures of different fish:</p>
+			<div class="fish-gallery">
+				<img src="https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Animals/Fish%20(1).png?raw=true" alt="Fish 1">
+				<img src="https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Animals/Fish%20(2).jpg?raw=true" alt="Fish 2">
+				<img src="https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Animals/Fish%20(3).jpg?raw=true" alt="Fish 3">
+				<img src="https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Animals/Fish%20(4).jpg?raw=true" alt="Fish 4">
+                <img src="https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Animals/Fish%20(5).jpg?raw=true" alt="Fish 5">
+                <img src="https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Animals/Fish%20(6).jpg?raw=true" alt="Fish 6">
+                <img src="https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Animals/Fish%20(7).jpg?raw=true" alt="Fish 7">
+				<img src="https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Animals/Fish%20(8).jpg?raw=true" alt="Fish 8">
+			</div>
+		</section>
+	</main>
+<footer class="dfooter">
+	<div class="footer-left">
+		<img src="https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Bg/my%20logo.png?raw=true" alt="logo" height="50" width="auto">
+		<p class="footer-name">Happiness is Animals &copy2023</p>
+	</div>
+	<div class="footer-icons">
+		<a href="https://web.facebook.com/?_rdc=1&_rdr"><img src="https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Bg/fb%20logo.png?raw=true" height="30" width="auto"><i class="Facebook"></i></a>
+		<a href="https://www.instagram.com/accounts/login/"><img src="https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Bg/insta%20logo.png?raw=true" height="30" width="auto"><i class="Instagram"></i></a>
+		<a href="https://twitter.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJsYW5nIjoiZW4ifQ%3D%3D%22%7D"><img src="https://github.com/amandiparamie/HappinessIsAnimals/blob/main/Animal%20Portraits/Bg/twitter%20logo.png?raw=true" height="30" width="auto"><i class="Twitter"></i></a>
+	</div>
+	<div class="footer-right">
+		<p>Drop your comments here:</p>
+		<form @submit.prevent="submitForm">
+			<input type="text" v-model="email" name="email" placeholder="Email">
+			<textarea v-model="message" name="message" placeholder="Message"></textarea>
+			<button type="submit">Send</button>
+		</form>
+	</div>
+</footer>
+<script>
+	var app = new Vue({
+		el: '.dfooter',
+		data: {
+			email: '',
+			message: ''
+		},
+		methods: {
+			submitForm: function () {
+				console.log('Email:', this.email);
+				console.log('Message:', this.message);
+				alert('Your comment has been submitted!');
+				this.email = '';
+				this.message = '';
+			}
+		}
+	});
+</script>
+</body>
+</html>
